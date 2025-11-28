@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(for file in docs/Sprint0_Setup_Data_Exploration.md docs/Sprint1_Data_Analysis_Preprocessing.md docs/Sprint2_Model_Development_LightGBM.md docs/Sprint6_Edge_Deployment.md docs/Sprint8_Documentation_Knowledge_Transfer.md)",
+      "Bash(do sed -i \"s/\\*\\*Date:\\*\\* 2025-11-21/**Date:** 2025-11-24/g\" \"$file\")",
+      "Bash(done)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

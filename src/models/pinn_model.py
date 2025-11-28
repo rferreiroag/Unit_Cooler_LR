@@ -548,7 +548,7 @@ def create_pinn_model(n_features: int, feature_names: List[str],
     print(f"\n{'='*80}")
     print(" PINN MODEL CREATED")
     print(f"{'='*80}")
-    print(f"  Architecture: {' → '.join(map(str, [n_features] + hidden_layers + [n_targets]))}")
+    print(f"  Architecture: {' -> '.join(map(str, [n_features] + hidden_layers + [n_targets]))}")
     print(f"  Dropout: {dropout}")
     print(f"  Lambda data: {lambda_data}")
     print(f"  Lambda physics: {lambda_physics}")

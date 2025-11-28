@@ -56,7 +56,7 @@ def load_processed_data():
     with open(data_dir / 'metadata.json', 'r') as f:
         metadata = json.load(f)
 
-    print(f"\n✓ Data loaded successfully")
+    print(f"\nOK Data loaded successfully")
     print(f"  Train: {X_train.shape}")
     print(f"  Val:   {X_val.shape}")
     print(f"  Test:  {X_test.shape}")
@@ -161,7 +161,7 @@ def train_pinn(data_dict, config: dict):
         verbose=1
     )
 
-    print("\n✓ Training complete")
+    print("\nOK Training complete")
 
     return model, history
 
@@ -269,7 +269,7 @@ def compare_with_baselines(pinn_results, target_names):
 
     # Save comparison
     comp_df.to_csv('results/pinn_vs_baselines.csv', index=False)
-    print(f"\n✓ Comparison saved to: results/pinn_vs_baselines.csv")
+    print(f"\nOK Comparison saved to: results/pinn_vs_baselines.csv")
 
     return comp_df
 
@@ -316,7 +316,7 @@ def plot_training_history(history):
     output_dir.mkdir(parents=True, exist_ok=True)
 
     plt.savefig(output_dir / 'pinn_training_history.png', dpi=300, bbox_inches='tight')
-    print(f"✓ Saved: plots/sprint3/pinn_training_history.png")
+    print(f"OK Saved: plots/sprint3/pinn_training_history.png")
     plt.close()
 
 
@@ -366,12 +366,12 @@ def main():
     # Save model (using .keras format for custom models)
     try:
         model.save('models/pinn_model.keras')
-        print(f"\n✓ Model saved: models/pinn_model.keras")
+        print(f"\nOK Model saved: models/pinn_model.keras")
     except Exception as e:
         print(f"\nWarning: Full model save failed: {e}")
         print("Saving weights only...")
         model.save_weights('models/pinn_model_weights.h5')
-        print(f"✓ Model weights saved: models/pinn_model_weights.h5")
+        print(f"OK Model weights saved: models/pinn_model_weights.h5")
 
     # Summary
     print("\n" + "="*80)
